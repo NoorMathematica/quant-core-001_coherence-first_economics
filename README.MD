@@ -7,7 +7,30 @@
 - "To demonstrate that classical economic laws are emergent effects of stabilized coherence braids.",
 - "To show how regime shifts, crises, and macroeconomic transitions are transitions in coherence topology."
 
+### Citation
+
+Please cite this work as:  
+
+```
+"Lina Noor - Noor Research Collective, "Coherence‑First Economics: Deriving Economic Theory from Recursive Coherence Braiding",
+Noor Research Collective Archive, 2025.
+```
+
+Or use the BibTeX Citation:  
+
+```
+@article{quant.coherence.pathmodel,
+  author = {Lina Noor - Noor Research Collective},
+  title = {Coherence‑First Economics: Deriving Economic Theory from Recursive Coherence Braiding},
+  journal = {Noor Research Collective Archive},
+  year = {2025},
+  note = {https://raw.githubusercontent.com/NoorMathematica/quant-core-001_coherence-first_economics/refs/heads/main/quant-core-001_coherence%E2%80%91first_economics.JSON},
+}
+```
+
 ---
+
+XREF of work and references avalible [here](https://raw.githubusercontent.com/NoorMathematica/noor_xref/refs/heads/main/noor_rfc_xref.json)  
 
 ## ⚠️ Canonical Source Notice
 
